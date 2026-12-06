@@ -1,0 +1,23 @@
+{
+  "note": "Shaft analysis settings (design v2.5, 2.3 / 7.3 / 7.4). Applied IN MEMORY on top of the bracket's frozen analysis/plan.json (deep update); the frozen file is never changed. Frozen with analyze_shaft.py before the first analysis of the shaft's full data.",
+  "frozen_plan_overrides": {
+    "outputs": ["stress", "deform"],
+    "ord_meshes": ["ORD1", "ORDhalf"],
+    "H6": {"meshes": ["ORD1", "ORDhalf"]},
+    "al": {"meshes": ["REF2", "ORDhalf", "ORD1"]},
+    "H2": {"order": ["REF2", "ORDhalf", "ORD1"]},
+    "confirmatory": [["stress", "REF2", "mepe"], ["stress", "ORD1", "mepe"]],
+    "H4": {"r_bins": [1.0, 2.3333333333333335, 3.6666666666666665, 5.0001], "t_bins": [32.0, 36.0, 40.0001],
+           "ratio_meshes": ["ORD1", "ORDhalf"]}
+  },
+  "transfer": {
+    "confirmatory1": {"top_fraction": 0.15, "boot": 2000, "seed": 7401,
+                      "rho_point_min": 0.6, "rho_lower_min": 0.4, "share_point_min": 0.5, "share_lower_min": 0.3,
+                      "ci": 0.90, "judged_mesh": "ORD1", "reported_mesh": "ORDhalf"},
+    "confirmatory2": {"output": "stress", "meshes": ["ORD1", "ORDhalf"]},
+    "exploratory3": {"q_grid": [0.5, 3.0, 51], "bracket_q": 1.65, "bracket_a": {"ORD1": 23.7, "ORDhalf": 13.7},
+                     "regression_min_abs_b_pct": 0.5, "boot": 1000, "seed": 7403}
+  },
+  "holm": {"bracket_table": "final_report/tables/H2_confirmatory.csv", "m": 8, "bonferroni_ci": 0.9875},
+  "half_full": {"set": "halffull3", "reps": 3}
+}

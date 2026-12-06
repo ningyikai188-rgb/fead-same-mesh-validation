@@ -1,0 +1,23 @@
+{
+  "design_version": "v2.5 (2026-12-02), section 2.3; reference half model cut at y = 0 (antisymmetric BC for both unit cases)",
+  "d": 20.0,
+  "sigma_nom": 100.0,
+  "lengths": {"Ls": "2d = 40", "Lb": "1.5 D"},
+  "ccx_bin": "ccx_pardiso",
+  "ccx_threads": 1,
+  "mkl_cbwr": "COMPATIBLE",
+  "gmsh_seed": 1,
+  "ho": "opt",
+  "node_cap": 900000,
+  "job_timeout_s": 10800,
+  "growth": 0.85,
+  "meshes": {
+    "ORD1":     {"hg": 3.0, "hf": 1.0, "half": false},
+    "ORDhalf":  {"hg": 3.0, "hf": 0.5, "half": false},
+    "REF":      {"hg": 3.0, "hf_rule": "min(pi*r/32, 0.25)", "near": {"xlim": 20.0, "size": 1.5}, "half": true, "cut_plane": "y = 0"},
+    "REF_full": {"same sizes as REF": true, "half": false}
+  },
+  "budget": {"fil_small_r": 2.55, "fil_mult_small": 0.5, "fil_mult_large": 0.7071067811865476, "near_mult": 0.7071067811865476},
+  "remesh": {"what": "Lb (fixed end position)", "scale_mm": 0.001, "rule": "rep 0 = 0; others U(-scale, scale), numpy default_rng(20341 + dp), as the bracket's perturbations()"},
+  "opts": {"slab_x": 20.0, "slab_tol": 0.75}
+}

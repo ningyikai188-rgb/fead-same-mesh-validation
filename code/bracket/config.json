@@ -1,0 +1,39 @@
+{
+  "design_version": "v2.2 (2026-11-21)",
+  "ccx_bin": "ccx_pardiso",
+  "ccx_threads": 1,
+  "mkl_cbwr": "COMPATIBLE",
+  "gmsh_seed": 1,
+  "ho": "opt",
+  "node_cap": 600000,
+  "job_timeout_s": 10800,
+  "ref2": {
+    "n_arc_min": 16,
+    "cap": 0.25,
+    "band": false
+  },
+  "ord_quarter_full": true,
+  "main_meshes": [
+    "ORD1",
+    "ORDhalf",
+    "ORDauto",
+    "ORDquarter",
+    "REF2"
+  ],
+  "test_only_meshes": [
+    "ORD2",
+    "ORD1_g12",
+    "ORD1_del",
+    "ORD1_half"
+  ],
+  "control_geometry": [
+    3.0,
+    1.5,
+    14.0,
+    55.0
+  ],
+  "opts": {
+    "save_tensors": true,
+    "hole_ring_width": 1.0
+  }
+}

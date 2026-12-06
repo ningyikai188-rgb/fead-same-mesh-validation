@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, dataset, or verification protocol, please cite the accompanying manuscript."
+title: "Same-Mesh Validation Hides Geometry-Dependent Discretization Bias in Surrogates of Linear-Elastic Parametric Finite Element Models (Code, Data, and Literature Audit)"
+version: "1.0.0"
+date-released: "2026-12-06"
+authors:
+  - family-names: "Ning"
+    given-names: "Yikai"
+    affiliation: "Department of Engineering, King's College London"
+license: "MIT"
+keywords:
+  - finite element verification
+  - discretization error
+  - surrogate modeling
+  - Gaussian process
+  - same-mesh validation
+  - stratified sampling

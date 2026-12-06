@@ -1,0 +1,20 @@
+{
+ "completeness": {
+  "expected": 1866,
+  "found": 1866,
+  "missing": [],
+  "extra": [],
+  "not_done": [
+   [
+    "S1|test|20|REF|base|0",
+    "CRASH"
+   ]
+  ]
+ },
+ "npz": {
+  "checked": 665,
+  "worst": 5.657552892834872e-08,
+  "bad": [],
+  "tol": 1e-05
+ }
+}

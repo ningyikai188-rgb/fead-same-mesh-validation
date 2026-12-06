@@ -1,0 +1,4 @@
+# shaft analysis frozen 2026-12-02 23:06:59 UTC (cloud, before any full shaft data existed); design v2.5 7.4 / step 7d
+535619caf7c470fa52cfed0ee47f0b26a25340becbe96c45a4ac9e95e4c21a45  shaft_data.py
+7d2e45f790bae577dddf38782fb2d0d743b6f153b2786ddd19f890d4aec1a1fa  analyze_shaft.py
+b63d6dd93c133b13fec8cdae1298bf58d05cf8f5008c6945625d742ad0f57535  plan_shaft.json
